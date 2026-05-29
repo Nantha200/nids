@@ -1,0 +1,87 @@
+[2026-04-29T02:00:31.828Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:00:31.830Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:00:31.830Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:00:31.860Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:09:38.458Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:09:38.461Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:09:38.462Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:09:38.486Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:12:29.919Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:12:29.922Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:12:29.923Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:12:29.942Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:13:13.765Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:13:13.767Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:13:13.768Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:13:13.786Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:15:21.437Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:15:21.440Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:15:21.440Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:15:21.459Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:16:08.102Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:16:08.105Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:16:08.105Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:16:08.128Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:16:09.753Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:16:09.757Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:16:09.758Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:16:09.785Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:16:40.048Z] [32minfo[39m: 🚀 NIDS Backend running on port 5000
+[2026-04-29T02:16:40.051Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:16:40.051Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:16:40.073Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:19:18.419Z] [32minfo[39m: 🚀 NIDS Backend running on port 5001
+[2026-04-29T02:19:18.421Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:19:18.422Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:19:18.448Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-04-29T02:20:31.131Z] [32minfo[39m: 🚀 NIDS Backend running on port 5001
+[2026-04-29T02:20:31.133Z] [32minfo[39m: 🔒 Security: Helmet, CORS, Rate Limiting enabled
+[2026-04-29T02:20:31.133Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-04-29T02:20:31.150Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-05-03T12:48:38.336Z] [32minfo[39m: 🚀 NIDS Backend running on port 5001
+[2026-05-03T12:48:38.339Z] [32minfo[39m: 🔒 Security Enabled: Helmet + CORS + Rate Limiting
+[2026-05-03T12:48:38.339Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-05-03T12:48:38.339Z] [32minfo[39m: 📡 API Root: http://localhost:5001/api
+[2026-05-03T12:48:38.340Z] [32minfo[39m: ❤️ Health: http://localhost:5001/api/health
+[2026-05-03T12:48:38.360Z] [32minfo[39m: ✅ MongoDB connected successfully
+[2026-05-03T12:48:51.787Z] [32minfo[39m: ::1 - - [03/May/2026:12:48:51 +0000] "GET /api/health HTTP/1.1" 200 246 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0"
+[2026-05-03T12:48:52.076Z] [32minfo[39m: ::1 - - [03/May/2026:12:48:52 +0000] "GET /favicon.ico HTTP/1.1" 404 52 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0"
+[2026-05-03T14:04:39.516Z] [32minfo[39m: ::1 - - [03/May/2026:14:04:39 +0000] "GET /api/capture/start HTTP/1.1" 404 58 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:04:39.959Z] [32minfo[39m: ::1 - - [03/May/2026:14:04:39 +0000] "GET /favicon.ico HTTP/1.1" 404 52 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:06:25.124Z] [32minfo[39m: Scapy capture started via AI service
+[2026-05-03T14:06:25.139Z] [32minfo[39m: ::1 - - [03/May/2026:14:06:25 +0000] "POST /api/capture/start HTTP/1.1" 200 80 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0"
+[2026-05-03T14:07:44.454Z] [32minfo[39m: ::1 - - [03/May/2026:14:07:44 +0000] "POST /api/capture/start HTTP/1.1" 400 35 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:07:56.484Z] [32minfo[39m: ::1 - - [03/May/2026:14:07:56 +0000] "POST /api/capture/start HTTP/1.1" 400 35 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:21:03.588Z] [32minfo[39m: ::1 - - [03/May/2026:14:21:03 +0000] "POST /api/capture/start HTTP/1.1" 400 35 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:21:35.771Z] [32minfo[39m: ::1 - - [03/May/2026:14:21:35 +0000] "POST /api/capture/stop HTTP/1.1" 200 70 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:27:10.994Z] [32minfo[39m: Scapy capture started via AI service
+[2026-05-03T14:27:10.998Z] [32minfo[39m: ::1 - - [03/May/2026:14:27:10 +0000] "POST /api/capture/start HTTP/1.1" 200 80 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:27:12.606Z] [32minfo[39m: ::1 - - [03/May/2026:14:27:12 +0000] "POST /api/capture/stop HTTP/1.1" 200 70 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:27:22.572Z] [32minfo[39m: Scapy capture started via AI service
+[2026-05-03T14:27:22.574Z] [32minfo[39m: ::1 - - [03/May/2026:14:27:22 +0000] "POST /api/capture/start HTTP/1.1" 200 80 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:00.816Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:00 +0000] "GET /api/alerts/blacklist HTTP/1.1" 304 - "http://localhost:3000/alerts" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:01.139Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:01 +0000] "GET /api/alerts/blacklist HTTP/1.1" 304 - "http://localhost:3000/alerts" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:10.911Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:10 +0000] "GET /api/blockchain/logs HTTP/1.1" 304 - "http://localhost:3000/blockchain" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:11.233Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:11 +0000] "GET /api/blockchain/logs HTTP/1.1" 304 - "http://localhost:3000/blockchain" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:19.144Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:19 +0000] "GET /api/blockchain/logs HTTP/1.1" 304 - "http://localhost:3000/blockchain" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:19.472Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:19 +0000] "GET /api/blockchain/logs HTTP/1.1" 304 - "http://localhost:3000/blockchain" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:22.543Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:22 +0000] "POST /api/blockchain/store HTTP/1.1" 200 277 "http://localhost:3000/blockchain" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:22.877Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:22 +0000] "GET /api/blockchain/logs HTTP/1.1" 200 330 "http://localhost:3000/blockchain" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:33.122Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:33 +0000] "POST /api/federated/train HTTP/1.1" 200 4534 "http://localhost:3000/federated" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:49.311Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:49 +0000] "POST /api/federated/train HTTP/1.1" 200 6218 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:28:59.355Z] [32minfo[39m: ::1 - - [03/May/2026:14:28:59 +0000] "POST /api/capture/stop HTTP/1.1" 200 70 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:29:01.032Z] [32minfo[39m: Scapy capture started via AI service
+[2026-05-03T14:29:01.033Z] [32minfo[39m: ::1 - - [03/May/2026:14:29:01 +0000] "POST /api/capture/start HTTP/1.1" 200 80 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:31:41.679Z] [32minfo[39m: ::1 - - [03/May/2026:14:31:41 +0000] "POST /api/capture/start HTTP/1.1" 400 35 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:52:29.855Z] [32minfo[39m: ::1 - - [03/May/2026:14:52:29 +0000] "GET /api/alerts/blacklist HTTP/1.1" 304 - "http://localhost:3000/alerts" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-03T14:52:30.095Z] [32minfo[39m: ::1 - - [03/May/2026:14:52:30 +0000] "GET /api/alerts/blacklist HTTP/1.1" 304 - "http://localhost:3000/alerts" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+[2026-05-04T02:56:30.802Z] [32minfo[39m: ::1 - - [04/May/2026:02:56:30 +0000] "POST /api/capture/start HTTP/1.1" 400 35 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0"
+[2026-05-04T02:56:33.334Z] [32minfo[39m: ::1 - - [04/May/2026:02:56:33 +0000] "POST /api/capture/stop HTTP/1.1" 200 70 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0"
+[2026-05-04T02:56:35.152Z] [32minfo[39m: Scapy capture started via AI service
+[2026-05-04T02:56:35.153Z] [32minfo[39m: ::1 - - [04/May/2026:02:56:35 +0000] "POST /api/capture/start HTTP/1.1" 200 80 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0"
+[2026-05-04T02:56:39.830Z] [32minfo[39m: ::1 - - [04/May/2026:02:56:39 +0000] "POST /api/capture/stop HTTP/1.1" 200 70 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0"
+[2026-05-04T03:13:13.712Z] [32minfo[39m: 🚀 NIDS Backend running on port 5001
+[2026-05-04T03:13:13.717Z] [32minfo[39m: 🔒 Security Enabled: Helmet + CORS + Rate Limiting
+[2026-05-04T03:13:13.718Z] [32minfo[39m: 🌐 WebSocket: Socket.io initialized
+[2026-05-04T03:13:13.718Z] [32minfo[39m: 📡 API Root: http://localhost:5001/api
+[2026-05-04T03:13:13.718Z] [32minfo[39m: ❤️ Health: http://localhost:5001/api/health

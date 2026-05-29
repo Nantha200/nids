@@ -1,0 +1,147 @@
+version: '3.9'
+
+services:
+
+  mongodb:
+    image: mongo:7.0
+    container_name: nids-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+      - ./data:/data/import
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password123
+      MONGO_INITDB_DATABASE: nids
+    healthcheck:
+      test: ["CMD", "mongosh", "-u", "admin", "-p", "password123", "--authenticationDatabase", "admin", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - nids-network
+
+  ganache:
+    image: trufflesuite/ganache:latest
+    container_name: nids-ganache
+    restart: unless-stopped
+    ports:
+      - "7545:7545"
+    command: >
+      --port 7545
+      --networkId 1337
+      --accounts 10
+      --mnemonic "nids blockchain security intrusion detection system ethereum"
+      --gasLimit 6721975
+      --gasPrice 20000000000
+    networks:
+      - nids-network
+
+  ai-service:
+    build:
+      context: ./ai-service
+    container_name: nids-ai-service
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./ai-service:/app
+      - ./data:/app/data
+      - ai_models:/app/saved_models
+    environment:
+      PYTHONUNBUFFERED: 1
+      MODEL_PATH: /app/saved_models
+      MONGO_URI: mongodb://admin:password123@mongodb:27017/nids?authSource=admin
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - nids-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+    # ✅ FIXED (inside ai-service)
+    # Enable only if needed
+    # network_mode: host
+    # cap_add:
+    #   - NET_ADMIN
+    #   - NET_RAW
+
+  backend:
+    build:
+      context: ./backend
+    container_name: nids-backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+      - backend_logs:/app/logs
+    environment:
+      PORT: 5000
+      MONGO_URI: mongodb://admin:password123@mongodb:27017/nids?authSource=admin
+      AI_SERVICE_URL: http://ai-service:8000
+      BLOCKCHAIN_RPC: http://ganache:7545
+      NODE_ENV: production
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      ai-service:
+        condition: service_healthy
+    networks:
+      - nids-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: nids-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    environment:
+      REACT_APP_API_URL: http://localhost:5000
+      REACT_APP_WS_URL: ws://localhost:5000
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - nids-network
+
+  mongo-express:
+    image: mongo-express:latest
+    container_name: nids-mongo-express
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://admin:password123@mongodb:27017/
+      ME_CONFIG_BASICAUTH_USERNAME: admin
+      ME_CONFIG_BASICAUTH_PASSWORD: nids2024
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - nids-network
+
+volumes:
+  mongo_data:
+  ai_models:
+  backend_logs:
+
+networks:
+  nids-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
